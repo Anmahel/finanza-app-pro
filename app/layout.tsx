@@ -16,8 +16,9 @@ const dmSans = DM_Sans({
 })
 
 export const metadata: Metadata = {
-  title: 'Vault - Personal Finance',
-  description: 'Your personal finance dashboard. Track balances, income, expenses, and commitments.',
+  title: 'Finanzas',
+  description: 'Gestión de gastos y parcelas',
+  manifest: '/manifest.json', // <--- Esto vincula el archivo automáticamente
   icons: {
     icon: [
       {
